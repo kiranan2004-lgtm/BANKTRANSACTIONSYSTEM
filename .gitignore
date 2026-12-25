@@ -1,0 +1,33 @@
+# Oracle SQL*Plus / SQLcl / SQL Developer logs & spool files
+*.log
+*.lst
+*.spool
+*.trc
+*.dmp
+
+# Oracle Wallet / TNS / Connection & Credential files
+*tnsnames.ora
+*sqlnet.ora
+*cwallet*
+*ewallet*
+*.env
+*.env.*
+*credentials*
+*secret*
+
+# Temporary & backup files
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE & Editor settings
+.vscode/
+.idea/
+*.iml
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
